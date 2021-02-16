@@ -1,1 +1,2 @@
-# Documentation for HobbyConnects App 
+# Functional Requirements 
+
