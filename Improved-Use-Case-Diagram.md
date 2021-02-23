@@ -1,1 +1,1 @@
-# Improved Use Case Diagram
+![Use-Case-2](https://github.com/skellyr/HobbyConnects/blob/main/pics/use-case-2.png)# Improved Use Case Diagram
